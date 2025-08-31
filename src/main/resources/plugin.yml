@@ -1,0 +1,5 @@
+name: DefaultProject
+version: "1.0.0"
+main: plugin.package.Main
+api: "1.0.5"
+author: Team Affliction
